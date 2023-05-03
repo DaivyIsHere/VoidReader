@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa8645fb2d14cdb48a774d92b0ab7e65, type: 3}
+  m_Name: FB_Bulbi
+  m_EditorClassIdentifier: 
+  totalGrowthSecond: 150
+  plantProduce: 8
+  plantName: Bulbi
+  plantType: glo
+  plantSprite: {fileID: 21300000, guid: 0e00caf9af265a241bc132ebd488d657, type: 3}
